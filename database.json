@@ -1665,13 +1665,13 @@
       "description": "Free and open-source manga reader.",
       "changelog": "• General performance and stability improvements",
       "isOpenSource": true,
-      "sourceUrl": "https://github.com/mihonapp/mihon",
+      "sourceUrl": "https://github.com/mihonapp/mihon#mihon",
       "vibrantColor": "#4A90E2",
       "specificDownloadUrl": "https://github.com/mihonapp/mihon/releases/download/v0.21.3/mihon-arm64-v8a-v0.21.3.apk",
       "variants": [],
       "isActive": true,
       "isFeatured": false,
-      "releaseDate": "2026-10-30"
+      "releaseDate": "2026-11-30"
     },
     {
       "id": 11,
