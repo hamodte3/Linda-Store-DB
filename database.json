@@ -2919,8 +2919,8 @@
       "version": "452.0.0.48.64",
       "versionCode": 999999999,
       "minSdkVersion": "28",
-      "sha256": "852db8add150902d5e6ad148f4c9931c02feb41d3f2b7c2ee13fb20bc4ff895b",
-      "size": "164.3 MB",
+      "sha256": "fc3884edb68dbdb498ff8be42a1b892db3620521de2120ab43c05ea706b2514d",
+      "size": "171.8 MB",
       "vibrantColor": "#EE631C",
       "description": "Luxury aesthetic Instagram client.",
       "changelog": "",
@@ -2931,8 +2931,8 @@
       "specificDownloadUrl": "https://github.com/hamodte3/Linda-Store-DB/releases/download/com.instazen.android-v452.0.0.48.64/InstaZen_452.0.0.48.64.apk",
       "isActive": true,
       "isFeatured": true,
-      "iconUrl": "https://cdn.jsdelivr.net/gh/hamodte3/Linda-Store-DB@main/icons/com.instazen.android.webp?t=1795688121",
-      "releaseDate": "2026-11-26",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hamodte3/Linda-Store-DB@main/icons/com.instazen.android.webp?t=1796057477",
+      "releaseDate": "2026-11-30",
       "variants": [
         {
           "name": "Clone",
