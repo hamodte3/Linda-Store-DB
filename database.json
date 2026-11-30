@@ -2628,8 +2628,8 @@
       "id": 78,
       "title": "Lumberjack Simulator 3D",
       "packageName": "com.lumberjack.simulator3d",
-      "version": "0.0.3",
-      "size": "223.3 MB",
+      "version": "1.0.5.2",
+      "size": "341.5 MB",
       "iconUrl": "https://apkvision.org/wp-content/uploads/2026/06/lumberjack-simulator-3d-140x140.png",
       "category": "Games",
       "modInfo": "Free Shopping, Heavy Machinery",
@@ -2638,10 +2638,11 @@
       "isOpenSource": false,
       "sourceUrl": null,
       "vibrantColor": "#7E5109",
-      "specificDownloadUrl": "https://dl.apkvision.org/lumberjack-simulator-3d/Lumberjack-Simulator-3D-v0.0.3.0-mod-apkvision.apk",
+      "specificDownloadUrl": "https://dl.apkvision.org/lumberjack-simulator-3d/Lumberjack-Simulator-3D-v1.0.5.2-mod-apkvision.apk",
       "isActive": true,
       "isFeatured": false,
-      "variants": []
+      "variants": [],
+      "releaseDate": "2026-11-30"
     },
     {
       "id": 81,
