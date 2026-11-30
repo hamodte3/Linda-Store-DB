@@ -56,7 +56,8 @@
       "variants": [
         {
           "name": "Game OBB",
-          "url": "https://gofile.io/d/t0LWs53k"
+          "url": "https://gofile.io/d/t0LWs53k",
+          "only_primary": true
         }
       ]
     },
