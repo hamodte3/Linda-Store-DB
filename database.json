@@ -2377,8 +2377,8 @@
       "id": 53,
       "title": "Gold Rush: Miner Sim",
       "packageName": "com.goldrush.minersimulator3d",
-      "version": "1.2.1",
-      "size": "180 MB",
+      "version": "1.3.0.2",
+      "size": "375.2 MB",
       "iconUrl": "https://apkvision.org/wp-content/uploads/2026/06/gold-rush-miner-simulator-3d-140x140.png",
       "category": "Games",
       "modInfo": "Free Shopping, Machines Unlocked",
@@ -2387,10 +2387,11 @@
       "isOpenSource": false,
       "sourceUrl": null,
       "vibrantColor": "#F39C12",
-      "specificDownloadUrl": "https://dl.apkvision.org/gold-rush-miner-simulator-3d/Gold-Rush-3D-Miner-Simulator-v1.2.1.0.3-mod-apkvision.apk",
+      "specificDownloadUrl": "https://dl.apkvision.org/gold-rush-miner-simulator-3d/Gold-Rush-3D-Miner-Simulator-v1.3.0.2-mod-apkvision.apk",
       "isActive": true,
       "isFeatured": false,
-      "variants": []
+      "variants": [],
+      "releaseDate": "2026-11-30"
     },
     {
       "id": 54,
