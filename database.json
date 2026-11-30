@@ -1575,13 +1575,15 @@
       "isFeatured": false
     },
     {
-      "id": 4,
-      "title": "TikTok You",
+      "title": "TikTok",
       "category": "Social",
       "packageName": "com.zhiliaoapp.musically",
       "clonePackageName": null,
-      "version": "47.4.3",
-      "size": "361.5 MB",
+      "version": "47.9.3",
+      "versionCode": 2024709030,
+      "minSdkVersion": "24",
+      "sha256": "4910d1da9803013145c2027f148172650ca902f412a00de676d408850e779768",
+      "size": "519.0 MB",
       "vibrantColor": "#FACE14",
       "description": "Filters 🚫, no Lives 📺, ads 📢, photos 📸, stories 📖, auto-streak 🔥, burnout prevention 🧘, fonts ✍️, icons 📱, colors 🎨",
       "changelog": "",
@@ -1589,12 +1591,13 @@
       "isOpenSource": false,
       "sourceUrl": null,
       "excludeFromSync": false,
-      "specificDownloadUrl": "https://github.com/hamodte3/Linda-Store-DB/releases/download/com.zhiliaoapp.musically-v47.4.3/TikTok_47.4.3.apk",
+      "specificDownloadUrl": "https://github.com/hamodte3/Linda-Store-DB/releases/download/com.zhiliaoapp.musically-v47.9.3/TikTok_47.9.3.apk",
       "isActive": true,
       "isFeatured": true,
-      "iconUrl": "https://cdn.jsdelivr.net/gh/hamodte3/Linda-Store-DB@main/icons/tiktok.webp",
-      "releaseDate": "2026-10-23",
-      "variants": []
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hamodte3/Linda-Store-DB@main/icons/com.zhiliaoapp.musically.webp?t=1796058219",
+      "releaseDate": "2026-11-30",
+      "variants": [],
+      "id": 4
     },
     {
       "id": 6,
