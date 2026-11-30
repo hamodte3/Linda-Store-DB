@@ -620,18 +620,18 @@
       "packageName": "com.reddit.frontpage",
       "clonePackageName": null,
       "version": "20260796",
-      "size": "83.3 MB",
+      "size": "79.3 MB",
       "iconUrl": "https://cdn.jsdelivr.net/gh/hamodte3/Linda-Store-DB@main/icons/reddit.webp",
       "category": "Social",
       "modInfo": "Ad-Free, Clean Links, Custom UI & Fonts",
       "description": "Custom client with ad-blocking and tracking removal.",
       "changelog": "• General performance and stability improvements",
       "isOpenSource": true,
-      "sourceUrl": "https://github.com/mandyoquinha-hash/Morphe-Builds-Beta-MicroG/releases",
+      "sourceUrl": "https://github.com/mandyoquinha-hash/Morphe-Builds-Beta-MicroG/releases#Reddit",
       "excludeFromSync": false,
       "vibrantColor": "#FF3F0C",
-      "releaseDate": "2026-11-29",
-      "specificDownloadUrl": "https://github.com/mandyoquinha-hash/Morphe-Builds-Beta-MicroG/releases/download/20260796/Reddit.apk",
+      "releaseDate": "2026-11-30",
+      "specificDownloadUrl": "https://github.com/mandyoquinha-hash/Morphe-Builds-Beta-MicroG/releases/download/20260798/Reddit.apk",
       "isActive": true,
       "isFeatured": false,
       "variants": []
@@ -3292,6 +3292,6 @@
       "NAGRAMXF",
       "ASUKA"
     ],
-    "lastOssSync": "لم تتم بعد"
+    "lastOssSync": "2026-11-30 15:07"
   }
 }
