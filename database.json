@@ -1579,7 +1579,7 @@
       "minSdkVersion": "24",
       "sha256": "4910d1da9803013145c2027f148172650ca902f412a00de676d408850e779768",
       "size": "372.8 MB",
-      "vibrantColor": "#FACE14",
+      "vibrantColor": "#C8B3FF",
       "description": "Filters 🚫, no Lives 📺, ads 📢, photos 📸, stories 📖, auto-streak 🔥, burnout prevention 🧘, fonts ✍️, icons 📱, colors 🎨",
       "changelog": "ℹ️ تفاصيل وإحصائيات الفيديو\n🕵️ حفظ الرسائل المحذوفة\n👻 وضع الشبح\n🎨 اختر أي لون مميز للواجهة\n🐟 تخطي الإعلانات تلقائيًا بواسطة الترجمة\n🗑️ حذف جماعي لإعادة النشر، والإعجابات، والمفضلة، وفيديوهاتك الخاصة بالضغط مع الاستمرار على علامة تبويب في ملفك الشخصي\n🖼️ حفظ التعليقات كصور\n▶️ رموز زمنية قابلة للنقر في التعليقات",
       "modInfo": "Filters 🚫, no Lives 📺, ads 📢, photos 📸, stories 📖, auto-streak 🔥, burnout prevention 🧘, fonts ✍️, icons 📱, colors 🎨",
@@ -1589,7 +1589,7 @@
       "specificDownloadUrl": "https://github.com/hamodte3/Linda-Store-DB/releases/download/com.zhiliaoapp.musically-v47.9.3/TikTok_47.9.3.apk",
       "isActive": true,
       "isFeatured": true,
-      "iconUrl": "https://cdn.jsdelivr.net/gh/hamodte3/Linda-Store-DB@main/icons/com.zhiliaoapp.musically.webp?t=1796058219",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hamodte3/Linda-Store-DB@main/icons/com.zhiliaoapp.musically.webp",
       "releaseDate": "2026-11-30",
       "variants": [],
       "id": 4
