@@ -1910,8 +1910,8 @@
       "id": 27,
       "title": "INSIDE",
       "packageName": "com.playdead.inside",
-      "version": "1.0.3",
-      "size": "1.1 GB",
+      "version": "1.0.240476",
+      "size": "1.68 GB",
       "iconUrl": "https://cdn.jsdelivr.net/gh/hamodte3/Linda-Store-DB@main/icons/com.playdead.inside.webp",
       "category": "Games",
       "modInfo": "Full Cinematic Game Unlocked",
@@ -1920,10 +1920,11 @@
       "isOpenSource": false,
       "sourceUrl": null,
       "vibrantColor": "#A0C0CF",
-      "specificDownloadUrl": "https://dl.apkvision.org/inside/INSIDE-v1.0.3-full-apkvision.apk",
+      "specificDownloadUrl": "https://dl.apkvision.org/inside/INSIDE-v1.0.240476-full-apkvision.apk",
       "isActive": true,
       "isFeatured": false,
-      "variants": []
+      "variants": [],
+      "releaseDate": "2026-11-30"
     },
     {
       "id": 28,
