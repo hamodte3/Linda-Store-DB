@@ -7,6 +7,28 @@
   },
   "apps": [
     {
+      "id": 210,
+      "title": "RE6 port",
+      "packageName": null,
+      "clonePackageName": null,
+      "version": "0.1.14",
+      "size": "4.6 MB",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hamodte3/Linda-Store-DB@main/icons/re6_port.webp",
+      "category": "Games",
+      "modInfo": "نسخة غير رسمية من ريزي 6 للأندرويد بأزرار لمس.. استمتع! 🎮🔥\n\nطريقة التثبيت:\n1. ثبّت الـ APK 📲\n2. فك ضغط ملف .7z 📦\n3. افتح التطبيق ⬅️ اسمح بالوصول للملفات ⬅️ اختر مجلد اللعبة 📁\n4. حدد مكان الحفظ ⬅️ اضغط \"ابدأ اللعبة\" وانطلق! 🚀",
+      "description": "",
+      "changelog": "",
+      "isOpenSource": false,
+      "sourceUrl": null,
+      "excludeFromSync": false,
+      "vibrantColor": "#102BC0",
+      "releaseDate": "2026-12-01",
+      "specificDownloadUrl": "https://dl.apkvision.org/resident-evil-6/RE6-port-v0.1.14-full-apkvision.apk",
+      "isActive": true,
+      "isFeatured": false,
+      "variants": []
+    },
+    {
       "id": 209,
       "title": "Far Cry 3 Mobile",
       "packageName": null,
