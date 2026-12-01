@@ -26,7 +26,13 @@
       "specificDownloadUrl": "https://dl.apkvision.org/far-cry-3/Far-Cry-3-Mobile-v0.3.8-APKVISION.apk",
       "isActive": true,
       "isFeatured": false,
-      "variants": []
+      "variants": [
+        {
+          "name": "Game Files",
+          "url": "https://dl.apkvision.net/far-cry-3/Far_Cry_3-apkvision.zip",
+          "only_primary": false
+        }
+      ]
     },
     {
       "id": 208,
