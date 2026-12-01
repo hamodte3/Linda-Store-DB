@@ -26,7 +26,13 @@
       "specificDownloadUrl": "https://dl.apkvision.org/resident-evil-6/RE6-port-v0.1.14-full-apkvision.apk",
       "isActive": true,
       "isFeatured": false,
-      "variants": []
+      "variants": [
+        {
+          "name": "Game File",
+          "url": "https://dl.apkvision.net/resident-evil-6/RE6-port-apkvision.7z",
+          "only_primary": false
+        }
+      ]
     },
     {
       "id": 209,
