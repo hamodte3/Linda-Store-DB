@@ -7,6 +7,28 @@
   },
   "apps": [
     {
+      "id": 212,
+      "title": "The Godfather",
+      "packageName": null,
+      "clonePackageName": null,
+      "version": "1.0",
+      "size": "142.0 MB",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hamodte3/Linda-Store-DB@main/icons/the_godfather.webp",
+      "category": "Games",
+      "modInfo": "نسخة غير رسمية من The Godfather للأندرويد بأزرار لمس.. استمتع! 🎮🔥\n\nداخل اللعبة ، راح يتحمل 2.4 جيجا بيانات اللعبة 📥✨",
+      "description": "",
+      "changelog": "",
+      "isOpenSource": false,
+      "sourceUrl": null,
+      "excludeFromSync": false,
+      "vibrantColor": "#FC2F1E",
+      "releaseDate": "2026-12-01",
+      "specificDownloadUrl": "https://dl.apkvision.org/the-godfather-the-game/The-Godfather-v1.0-APKVISION.apk",
+      "isActive": true,
+      "isFeatured": false,
+      "variants": []
+    },
+    {
       "id": 211,
       "title": "Call of Duty: MW3",
       "packageName": null,
