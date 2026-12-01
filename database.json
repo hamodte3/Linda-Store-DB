@@ -7,6 +7,28 @@
   },
   "apps": [
     {
+      "id": 211,
+      "title": "CoD",
+      "packageName": null,
+      "clonePackageName": null,
+      "version": "0.1.15-81f61c1",
+      "size": "18.1 MB",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hamodte3/Linda-Store-DB@main/icons/cod.webp",
+      "category": "Games",
+      "modInfo": "نسخة غير رسمية من Call of Duty: MW3 للأندرويد بأزرار لمس.. استمتع! 🎮🔥\n\nطريقة التشغيل:\n1. ثبّت الـ APK 📲\n2. حمّل ملف الـ .iso 📂\n3. افتح التطبيق واختار ملف الـ .iso 🎯\n4. انتظر بناء اللعبة (خلّ الملف مكانه) ⏳\n5. اضغط \"العب\" وانطلق! 🚀",
+      "description": "",
+      "changelog": "",
+      "isOpenSource": false,
+      "sourceUrl": null,
+      "excludeFromSync": false,
+      "vibrantColor": "#79A51C",
+      "releaseDate": "2026-12-01",
+      "specificDownloadUrl": "https://dl.apkvision.org/call-of-duty-modern-warfare-3/CoD-Modern-Warfare-3-v0.1.15-81f61c1-full-apkvision.apk",
+      "isActive": true,
+      "isFeatured": false,
+      "variants": []
+    },
+    {
       "id": 210,
       "title": "RE6 port",
       "packageName": null,
