@@ -7,6 +7,28 @@
   },
   "apps": [
     {
+      "id": 209,
+      "title": "Far Cry 3 Mobile",
+      "packageName": null,
+      "clonePackageName": null,
+      "version": "0.3.8",
+      "size": "49.9 MB",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hamodte3/Linda-Store-DB@main/icons/far_cry_3_mobile.webp",
+      "category": "Games",
+      "modInfo": "نسخة غير رسمية من Far Cry 3 للأندرويد بأزرار لمس.. استمتع! 🎮🔥\n\nطريقة التشغيل:\n1️⃣ ثبّت الـ APK 📲\n2️⃣ افتح التطبيق واختار ملفات اللعبة 📂\n3️⃣ حدد ملف الـ zip الخاص باللعبة 📦\n4️⃣ اختر لغة الصوت 🔊\n5️⃣ انطلق والعب! 🚀\n\nالمتطلبات:\n⚙️ أندرويد: 8.0 إلى 15\n💾 مساحة: 4.23 جيجا\n🐏 رام: 6-8 جيجا أو أكثر",
+      "description": "",
+      "changelog": "",
+      "isOpenSource": false,
+      "sourceUrl": null,
+      "excludeFromSync": false,
+      "vibrantColor": "#B7000F",
+      "releaseDate": "2026-12-01",
+      "specificDownloadUrl": "https://dl.apkvision.org/far-cry-3/Far-Cry-3-Mobile-v0.3.8-APKVISION.apk",
+      "isActive": true,
+      "isFeatured": false,
+      "variants": []
+    },
+    {
       "id": 208,
       "title": "Black Android",
       "packageName": null,
