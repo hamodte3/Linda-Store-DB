@@ -26,7 +26,13 @@
       "specificDownloadUrl": "https://dl.apkvision.org/call-of-duty-modern-warfare-3/CoD-Modern-Warfare-3-v0.1.15-81f61c1-full-apkvision.apk",
       "isActive": true,
       "isFeatured": false,
-      "variants": []
+      "variants": [
+        {
+          "name": "Game File",
+          "url": "https://dl.apkvision.net/call-of-duty-modern-warfare-3/Call-of-Duty-Modern-Warfare-3-apkvision.iso",
+          "only_primary": false
+        }
+      ]
     },
     {
       "id": 210,
