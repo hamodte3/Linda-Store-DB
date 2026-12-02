@@ -7,6 +7,28 @@
   },
   "apps": [
     {
+      "id": 214,
+      "title": "Crysis 2 M Edition",
+      "packageName": null,
+      "clonePackageName": null,
+      "version": "1.0.20",
+      "size": "97.8 MB",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hamodte3/Linda-Store-DB@main/icons/crysis_2_m_edition.webp",
+      "category": "Games",
+      "modInfo": "نسخة غير رسمية من Crysis 2 – Maximum Edition للأندرويد بأزرار لمس.. استمتع! 🎮🔥\n\nطريقة التثبيت:\n1. ثبّت الـ APK 📲\n2. فك ضغط ملف .7z لمجلد Crysis2 📂\n3. انقل المجلد للمسار: /storage/emulated/0/Crysis2 📍\n4. افتح اللعبة، وافق على إذن \"الوصول للملفات\"، وانطلق! 🚀",
+      "description": "",
+      "changelog": "",
+      "isOpenSource": false,
+      "sourceUrl": null,
+      "excludeFromSync": false,
+      "vibrantColor": "#DD2D06",
+      "releaseDate": "2026-12-02",
+      "specificDownloadUrl": "https://dl.apkvision.org/crysis-2-maximum-edition/Crysis-2-M-Edition-v1.0.20-full-apkvision.apk",
+      "isActive": true,
+      "isFeatured": false,
+      "variants": []
+    },
+    {
       "id": 213,
       "title": "Have a Nice Death",
       "packageName": null,
