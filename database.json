@@ -7,6 +7,28 @@
   },
   "apps": [
     {
+      "id": 213,
+      "title": "Have a Nice Death",
+      "packageName": null,
+      "clonePackageName": null,
+      "version": "1.0",
+      "size": "125.6 MB",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hamodte3/Linda-Store-DB@main/icons/have_a_nice_death.webp",
+      "category": "Games",
+      "modInfo": "نسخة غير رسمية من Have a Nice Death للأندرويد مع تحكم باللمس 🎮 استمتع! ✨\n\nداخل اللعبة ، راح يتحمل 1.1 جيجا بيانات إضافية 📥",
+      "description": "",
+      "changelog": "",
+      "isOpenSource": false,
+      "sourceUrl": null,
+      "excludeFromSync": false,
+      "vibrantColor": "#84AEA2",
+      "releaseDate": "2026-12-02",
+      "specificDownloadUrl": "https://dl.apkvision.org/have-a-nice-death/Have-a-Nice-Death-v1.0-APKVISION.apk",
+      "isActive": true,
+      "isFeatured": false,
+      "variants": []
+    },
+    {
       "id": 212,
       "title": "The Godfather",
       "packageName": null,
