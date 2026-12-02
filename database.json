@@ -26,7 +26,13 @@
       "specificDownloadUrl": "https://dl.apkvision.org/crysis-2-maximum-edition/Crysis-2-M-Edition-v1.0.20-full-apkvision.apk",
       "isActive": true,
       "isFeatured": false,
-      "variants": []
+      "variants": [
+        {
+          "name": "Game Files",
+          "url": "https://dl.apkvision.net/crysis-2-maximum-edition/Crysis2-apkvision.7z",
+          "only_primary": false
+        }
+      ]
     },
     {
       "id": 213,
