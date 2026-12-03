@@ -400,7 +400,7 @@
       "size": "45.0 MB",
       "iconUrl": "https://cdn.jsdelivr.net/gh/hamodte3/Linda-Store-DB@main/icons/skyrim.webp",
       "category": "Games",
-      "modInfo": "How to Run 🎮\n\n1. Download the Skyrim APK for Android 📲\n2. Prepare the PC version files (Steam 1.9.32.0.8) 💻\n3. Make sure these files exist: (TESV.exe, TESV_unpacked.exe, d3dx9_42.dll, binkw32.dll, X3DAudio1_7.dll, and the Data folder) 📂\n4. Move them into a folder named Skyrim in your internal storage (outside Android/data) 📁\n5. Open the app ➡️ Select the Skyrim folder ➡️ Grant permissions ✅\n6. Wait for Ready ⏳\n7. For best performance: lower graphics, set resolution to 480p/540p, and disable antialiasing ⚙️\n8. Tap Play and enjoy! ⚔️🐉",
+      "modInfo": "شغل سكايرم 🎮:\n\n1. نزل APK 📲\n2. جهز ملفات اللعبة 📂\n3. انقلهم لمجلد Skyrim (بره الداونلود) 📁\n4. افتح التطبيق ⬅️ اختر المجلد ⬅️ وافق ✅\n5. استنى Ready ⏳\n6. للأداء: قلل الجرافيكس والدقة (480p/540p) واقفل antialiasing ⚙️\n7. دوس Play واستمتع! ⚔️🐉",
       "description": "",
       "changelog": "• General performance and stability improvements",
       "isOpenSource": false,
