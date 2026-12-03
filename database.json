@@ -1754,7 +1754,7 @@
       "id": 6,
       "title": "BannerHub",
       "packageName": "com.ludashi.aibench",
-      "version": "6.3.1",
+      "version": "1.0.2-631-Patched-Ludashi",
       "size": "73.9 MB",
       "iconUrl": "https://play-lh.googleusercontent.com/Mk2KpvFE11d4XbD3_A8yBIyiCEv2-gszIB_jOIVMHFM4A_RKjE62QygkWKxRQkCPsT0=w480-h960-rw",
       "category": "Emulators",
@@ -1762,12 +1762,13 @@
       "description": "Gaming container environment to run PC games on Android.",
       "changelog": "",
       "isOpenSource": true,
-      "sourceUrl": "https://github.com/The412Banner/bannerhub-revanced",
+      "sourceUrl": "https://github.com/The412Banner/bannerhub-revanced#BannerHub",
       "vibrantColor": "#5B2C6F",
-      "specificDownloadUrl": "https://github.com/hamodte3/Linda-Store-DB/releases/download/v_1792108135/BannerHub_v6_Ludashi_6.3.1.apk",
+      "specificDownloadUrl": "https://github.com/The412Banner/bannerhub-revanced/releases/download/v1.0.2-631/BannerHub-V6-1.0.2-631-Patched-Ludashi.apk",
       "variants": [],
       "isActive": true,
-      "isFeatured": false
+      "isFeatured": false,
+      "releaseDate": "2026-12-03"
     },
     {
       "id": 8,
