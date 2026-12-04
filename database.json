@@ -7,6 +7,28 @@
   },
   "apps": [
     {
+      "id": 215,
+      "title": "No I m not a Human",
+      "packageName": null,
+      "clonePackageName": null,
+      "version": "1.6-gles",
+      "size": "798.7 MB",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hamodte3/Linda-Store-DB@main/icons/no_i_m_not_a_human.webp",
+      "category": "Games",
+      "modInfo": "نسخة أندرويد غير رسمية من لعبة \"لا، أنا لست إنساناً\"📱 تمت إضافة التحكم باللمس. استمتعوا! 🎮✨",
+      "description": "",
+      "changelog": "",
+      "isOpenSource": false,
+      "sourceUrl": null,
+      "excludeFromSync": false,
+      "vibrantColor": "#088364",
+      "releaseDate": "2026-12-04",
+      "specificDownloadUrl": "https://dl.apkvision.org/no-im-not-a-human/No-I-m-not-a-Human-v1.6-gles-full-apkvision.apk",
+      "isActive": true,
+      "isFeatured": false,
+      "variants": []
+    },
+    {
       "id": 214,
       "title": "Crysis 2 M Edition",
       "packageName": null,
