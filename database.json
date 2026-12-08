@@ -7,6 +7,28 @@
   },
   "apps": [
     {
+      "id": 216,
+      "title": "Resident Evil",
+      "packageName": null,
+      "clonePackageName": null,
+      "version": "0.3.5",
+      "size": "351.2 MB",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hamodte3/Linda-Store-DB@main/icons/resident_evil.webp",
+      "category": "Games",
+      "modInfo": "بورت للاندرويد.",
+      "description": "",
+      "changelog": "",
+      "isOpenSource": false,
+      "sourceUrl": null,
+      "excludeFromSync": false,
+      "vibrantColor": "#F17803",
+      "releaseDate": "2026-12-08",
+      "specificDownloadUrl": "https://dl.apkvision.org/resident-evil-7/Resident-Evil-7-v0.3.5-APKVISION.apk",
+      "isActive": true,
+      "isFeatured": false,
+      "variants": []
+    },
+    {
       "id": 215,
       "title": "No I m not a Human",
       "packageName": null,
