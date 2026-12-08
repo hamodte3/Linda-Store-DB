@@ -26,7 +26,13 @@
       "specificDownloadUrl": "https://dl.apkvision.org/resident-evil-7/Resident-Evil-7-v0.3.5-APKVISION.apk",
       "isActive": true,
       "isFeatured": false,
-      "variants": []
+      "variants": [
+        {
+          "name": "Obb",
+          "url": "https://gofile.io/d/Gp4WpjOM",
+          "only_primary": false
+        }
+      ]
     },
     {
       "id": 215,
