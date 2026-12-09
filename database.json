@@ -33,7 +33,13 @@
       "specificDownloadUrl": "https://dl.apkvision.org/persona-5-royal/P5R-v0.5.8-full-apkvision.apk",
       "isActive": true,
       "isFeatured": false,
-      "variants": []
+      "variants": [
+        {
+          "name": "Game File",
+          "url": "https://dl.apkvision.net/persona-5-royal/Persona-5-Royal-apkvision.zip",
+          "only_primary": false
+        }
+      ]
     },
     {
       "id": 221,
