@@ -3252,11 +3252,11 @@
       "isOpenSource": true,
       "sourceUrl": "https://github.com/exteraSquad/exteraGram",
       "excludeFromSync": false,
-      "specificDownloadUrl": "https://github.com/hamodte3/Linda-Store-DB/releases/download/com.exteragram.messenger-v13.2.2/exteraGram_13.2.2.apk",
+      "specificDownloadUrl": "https://github.com/exteraSquad/exteraGram/releases/download/v13.2.2/exteraGram-full-universal-20261124.apk",
       "isActive": true,
       "isFeatured": true,
       "iconUrl": "https://cdn.jsdelivr.net/gh/hamodte3/Linda-Store-DB@main/icons/com.exteragram.messenger.webp",
-      "releaseDate": "2026-11-26",
+      "releaseDate": "2026-12-09",
       "variants": [],
       "id": 99
     },
