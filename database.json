@@ -7,6 +7,28 @@
   },
   "apps": [
     {
+      "id": 218,
+      "title": "MeeTube",
+      "packageName": null,
+      "clonePackageName": null,
+      "version": "3.7.2",
+      "size": "35.1 MB",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hamodte3/Linda-Store-DB@main/icons/meetube.webp",
+      "category": "Exclusive",
+      "modInfo": "يوتيوب ويوتيوب ميوزك بتطبيق واحد! 🎶 واجهة زجاجية خرافية، بدون إعلانات، تشغيل بالخلفية، مع لايركس وتحميل 4K. 🚀",
+      "description": "",
+      "changelog": "",
+      "isOpenSource": false,
+      "sourceUrl": null,
+      "excludeFromSync": false,
+      "vibrantColor": "#FF4230",
+      "releaseDate": "2026-12-09",
+      "specificDownloadUrl": "https://github.com/yashoncode/meetube/releases/download/v3.7.2/MeeTube_3.7.2_arm64-v8a.apk",
+      "isActive": true,
+      "isFeatured": false,
+      "variants": []
+    },
+    {
       "id": 217,
       "title": "No Mans Sky",
       "packageName": null,
