@@ -37,7 +37,7 @@
         {
           "name": "Obb / Cache",
           "url": "https://dl.apkvision.net/persona-3-fes/Persona-3-FES-apkvision.iso",
-          "only_primary": false
+          "only_primary": true
         }
       ]
     },
