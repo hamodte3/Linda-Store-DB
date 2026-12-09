@@ -309,7 +309,7 @@
         {
           "name": "Game iso",
           "url": "https://dl.apkvision.net/black/Black-Android-apkvision.iso",
-          "only_primary": false
+          "only_primary": true
         }
       ]
     },
