@@ -7,6 +7,28 @@
   },
   "apps": [
     {
+      "id": 219,
+      "title": "X",
+      "packageName": null,
+      "clonePackageName": null,
+      "version": "12.50.0-prod.01",
+      "size": "138.6 MB",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hamodte3/Linda-Store-DB@main/icons/x.webp",
+      "category": "Social",
+      "modInfo": "تصميم جديد، ميزات، تخصيصات، بدون إعلانات، تنزيل مباشر ، ثيمات والمزيد! ✨",
+      "description": "",
+      "changelog": "",
+      "isOpenSource": false,
+      "sourceUrl": null,
+      "excludeFromSync": false,
+      "vibrantColor": "#00E5FF",
+      "releaseDate": "2026-12-09",
+      "specificDownloadUrl": "https://github.com/mandyoquinha-hash/Piko-Builds/releases/download/20270116/X.v12.50.0-prod.01.apk",
+      "isActive": true,
+      "isFeatured": false,
+      "variants": []
+    },
+    {
       "id": 218,
       "title": "MeeTube",
       "packageName": null,
