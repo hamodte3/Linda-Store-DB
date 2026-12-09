@@ -5,6 +5,18 @@
     "update_url": "https://github.com/hamodte3/Linda-Store-DB/releases/download/store-assets/Leen_Store_v7.6.apk",
     "maintenance_mode": false
   },
+  "categories": {
+    "Media": "الوسائط",
+    "Social": "التواصل",
+    "Tools": "الأدوات",
+    "Games": "الألعاب",
+    "Editors": "التصميم والمونتاج",
+    "Emulators": "المحاكيات",
+    "Customization": "التخصيص",
+    "Productivity": "الإنتاجية",
+    "Exclusive": "حصريات المتجر",
+    "Daily": "لكل يوم"
+  },
   "apps": [
     {
       "id": 219,
