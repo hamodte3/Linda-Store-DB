@@ -14,6 +14,28 @@
   },
   "apps": [
     {
+      "id": 222,
+      "title": "P5R",
+      "packageName": null,
+      "clonePackageName": null,
+      "version": "0.5.8",
+      "size": "3.5 MB",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hamodte3/Linda-Store-DB@main/icons/p5r.webp",
+      "category": "Games",
+      "modInfo": "بورت غير رسمي لـ Persona 5 Royal على أندرويد مع تحكم باللمس 🎮 استمتع!\n\nالتثبيت:\n1. حمّل ثبّت الـ APK.\n2. فك ضغط اللعبة في أي مكان.\n3. افتح الـ Launcher وامنح صلاحية \"الوصول لجميع الملفات\".\n4. اختر ملف اللعبة (.nsp).\n5. اختر ملف المفاتيح (prod.keys).\n6. اضغط \"Prepare\" واترك التطبيق مفتوحاً لترجمة الشيدرز (مرة واحدة فقط).\n7. اضغط Play للعب! 🚀\n\nملاحظة: واجهة الـ Launcher بالإنجليزية فقط.",
+      "description": "",
+      "changelog": "",
+      "isOpenSource": false,
+      "sourceUrl": null,
+      "excludeFromSync": false,
+      "vibrantColor": "#F50329",
+      "releaseDate": "2026-12-09",
+      "specificDownloadUrl": "https://dl.apkvision.org/persona-5-royal/P5R-v0.5.8-full-apkvision.apk",
+      "isActive": true,
+      "isFeatured": false,
+      "variants": []
+    },
+    {
       "id": 221,
       "title": "Persona 3 FES",
       "packageName": null,
