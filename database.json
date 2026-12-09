@@ -1,7 +1,7 @@
 {
   "updateInfo": {
     "cloud_version_name": "7.6",
-    "cloud_version_code": 250,
+    "cloud_version_code": 260,
     "update_url": "https://github.com/hamodte3/Linda-Store-DB/releases/download/store-assets/Leen_Store_v7.7.apk",
     "maintenance_mode": false,
     "force_update": true
