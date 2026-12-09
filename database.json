@@ -33,7 +33,13 @@
       "specificDownloadUrl": "https://dl.apkvision.org/persona-3-fes/Persona-3-FES-v0.1.1-APKVISION.apk",
       "isActive": true,
       "isFeatured": false,
-      "variants": []
+      "variants": [
+        {
+          "name": "Obb / Cache",
+          "url": "https://dl.apkvision.net/persona-3-fes/Persona-3-FES-apkvision.iso",
+          "only_primary": false
+        }
+      ]
     },
     {
       "id": 220,
