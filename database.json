@@ -6,6 +6,7 @@
     "maintenance_mode": false
   },
   "categories": {
+    "Daily": "لكل يوم",
     "Media": "الوسائط",
     "Social": "التواصل",
     "Tools": "الأدوات",
@@ -14,8 +15,7 @@
     "Emulators": "المحاكيات",
     "Customization": "التخصيص",
     "Productivity": "الإنتاجية",
-    "Exclusive": "حصريات المتجر",
-    "Daily": "لكل يوم"
+    "Exclusive": "حصريات المتجر"
   },
   "apps": [
     {
