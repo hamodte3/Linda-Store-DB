@@ -14,6 +14,28 @@
   },
   "apps": [
     {
+      "id": 221,
+      "title": "Persona 3 FES",
+      "packageName": null,
+      "clonePackageName": null,
+      "version": "0.1.1",
+      "size": "34.0 MB",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hamodte3/Linda-Store-DB@main/icons/persona_3_fes.webp",
+      "category": "Games",
+      "modInfo": "بورت غير رسمي لـ Persona 3 FES على أندرويد من Betax24 🎮\nتحكم باللمس + محاكاة PS2 مدمجة 📱\nتحكم مخصص + ~30 FPS على Snapdragon 695 ⚡\nيدعم مودات: HD Overhaul v0.14، Japanese Undub v1.2، أعضاء فريق قابلين للتحكم، شاشة عريضة، وضع 480p 🛠️\nالأداء يختلف حسب جهازك والمودات 📉",
+      "description": "",
+      "changelog": "",
+      "isOpenSource": false,
+      "sourceUrl": null,
+      "excludeFromSync": false,
+      "vibrantColor": "#FA0105",
+      "releaseDate": "2026-12-09",
+      "specificDownloadUrl": "https://dl.apkvision.org/persona-3-fes/Persona-3-FES-v0.1.1-APKVISION.apk",
+      "isActive": true,
+      "isFeatured": false,
+      "variants": []
+    },
+    {
       "id": 220,
       "title": "Dispatch",
       "packageName": null,
