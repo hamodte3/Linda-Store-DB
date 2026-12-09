@@ -452,7 +452,7 @@
       "minSdkVersion": "28",
       "sha256": "4301cc0671991e603fbc8450003cc3d8094cd7dbf94a3c548a3b254e1cdd0753",
       "size": "200.6 MB",
-      "vibrantColor": "#00C155",
+      "vibrantColor": "#AF075F",
       "description": "",
       "changelog": "Full Game Port with Arabic Translation",
       "modInfo": "Full Game Port with Arabic Translation",
@@ -462,7 +462,7 @@
       "specificDownloadUrl": "https://github.com/hamodte3/Linda-Store-DB/releases/download/com.Voidway.MiSideZero-vAlpha_0.7/MiSide__Zero_Alpha.0.7.apk",
       "isActive": true,
       "isFeatured": false,
-      "iconUrl": "https://cdn.jsdelivr.net/gh/hamodte3/Linda-Store-DB@main/icons/com.Voidway.MiSideZero.webp?t=1795685548",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hamodte3/Linda-Store-DB@main/icons/com.voidway.misidezero.webp",
       "releaseDate": "2026-11-26",
       "variants": [],
       "id": 201
