@@ -37,7 +37,7 @@
         {
           "name": "Game Files",
           "url": "https://dl.apkvision.net/persona-4-golden/Persona-4-Golden-apkvision.7z",
-          "only_primary": false
+          "only_primary": true
         }
       ]
     },
