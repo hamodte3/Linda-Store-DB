@@ -116,7 +116,7 @@
     {
       "id": 218,
       "title": "MeeTube",
-      "packageName": null,
+      "packageName": "io.yash.meetube",
       "clonePackageName": null,
       "version": "3.7.2",
       "size": "35.1 MB",
