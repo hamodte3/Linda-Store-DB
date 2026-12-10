@@ -14,6 +14,28 @@
   },
   "apps": [
     {
+      "id": 223,
+      "title": "P4G",
+      "packageName": null,
+      "clonePackageName": null,
+      "version": "0.4.5-beta",
+      "size": "8.5 MB",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hamodte3/Linda-Store-DB@main/icons/p4g.webp",
+      "category": "Games",
+      "modInfo": "بورت غير رسمي لـ Persona 4 Golden على أندرويد مع تحكم باللمس 🎮 استمتع!\nالتثبيت:\n1. حمّل ثبّت P4G launcher APK.\n2. حمّل واستخرج Persona-4-Golden-apkvision.7z (فيه اللعبة و prod.keys).\n3. افتح الـ launcher، اضغط Choose بجانب Game file (.nsp / .xci) واختر ملف اللعبة.\n4. اضغط Choose بجانب Keys (prod.keys) واختر ملف prod.keys.\n5. اضغط Prepare وانتظر.\n6. اضغط Play للعب! 🚀",
+      "description": "",
+      "changelog": "",
+      "isOpenSource": false,
+      "sourceUrl": null,
+      "excludeFromSync": false,
+      "vibrantColor": "#0073F7",
+      "releaseDate": "2026-12-10",
+      "specificDownloadUrl": "https://dl.apkvision.org/persona-4-golden/P4G-v0.4.5-beta-full-apkvision.apk",
+      "isActive": true,
+      "isFeatured": false,
+      "variants": []
+    },
+    {
       "id": 222,
       "title": "P5R",
       "packageName": null,
