@@ -33,7 +33,13 @@
       "specificDownloadUrl": "https://dl.apkvision.org/persona-4-golden/P4G-v0.4.5-beta-full-apkvision.apk",
       "isActive": true,
       "isFeatured": false,
-      "variants": []
+      "variants": [
+        {
+          "name": "Game Files",
+          "url": "https://dl.apkvision.net/persona-4-golden/Persona-4-Golden-apkvision.7z",
+          "only_primary": false
+        }
+      ]
     },
     {
       "id": 222,
