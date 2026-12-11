@@ -14,6 +14,28 @@
   },
   "apps": [
     {
+      "id": 224,
+      "title": "Undertale Red and Yellow AR By riitz11 Arab1games",
+      "packageName": null,
+      "clonePackageName": null,
+      "version": "1.0",
+      "size": "189.4 MB",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hamodte3/Linda-Store-DB@main/icons/undertale_red_and_yellow__ar_by_riitz11____arab1games1.webp",
+      "category": "Games",
+      "modInfo": "معربة بالكامل.",
+      "description": "",
+      "changelog": "",
+      "isOpenSource": false,
+      "sourceUrl": null,
+      "excludeFromSync": false,
+      "vibrantColor": "#FF2500",
+      "releaseDate": "2026-12-11",
+      "specificDownloadUrl": "https://github.com/hamodte3/Linda-Store-DB/releases/download/store-assets/Undertale_Red_and_Yellow__AR_By_riitz11____Arab1games1_.apk",
+      "isActive": true,
+      "isFeatured": false,
+      "variants": []
+    },
+    {
       "id": 223,
       "title": "P4G",
       "packageName": null,
