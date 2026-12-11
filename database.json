@@ -14,6 +14,28 @@
   },
   "apps": [
     {
+      "id": 225,
+      "title": "stardew valley AR By Arab1games",
+      "packageName": null,
+      "clonePackageName": null,
+      "version": "1.0",
+      "size": "365.3 MB",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hamodte3/Linda-Store-DB@main/icons/stardew_valley__ar_by_ليث____arab1games1.webp",
+      "category": "Games",
+      "modInfo": "معربة بالكامل.",
+      "description": "",
+      "changelog": "",
+      "isOpenSource": false,
+      "sourceUrl": null,
+      "excludeFromSync": false,
+      "vibrantColor": "#FFD921",
+      "releaseDate": "2026-12-11",
+      "specificDownloadUrl": "https://github.com/hamodte3/Linda-Store-DB/releases/download/store-assets/stardew_valley__AR_By________Arab1games1_.apk",
+      "isActive": true,
+      "isFeatured": false,
+      "variants": []
+    },
+    {
       "id": 224,
       "title": "Undertale Red And Yellow",
       "packageName": null,
