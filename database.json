@@ -14,6 +14,28 @@
   },
   "apps": [
     {
+      "id": 226,
+      "title": "Persona 2 Batsu AR By abdora Arab1games",
+      "packageName": null,
+      "clonePackageName": null,
+      "version": "1.0",
+      "size": "734.3 MB",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hamodte3/Linda-Store-DB@main/icons/persona_2_batsu_ar_by_abdora_arab1games.webp",
+      "category": "Games",
+      "modInfo": "معربة بالكامل.",
+      "description": "",
+      "changelog": "",
+      "isOpenSource": false,
+      "sourceUrl": null,
+      "excludeFromSync": false,
+      "vibrantColor": "#B73400",
+      "releaseDate": "2026-12-11",
+      "specificDownloadUrl": "https://github.com/hamodte3/Linda-Store-DB/releases/download/store-assets/Persona_2_Batsu__AR_By_abdora____Arab1games1_.zip",
+      "isActive": true,
+      "isFeatured": false,
+      "variants": []
+    },
+    {
       "id": 225,
       "title": "stardew valley",
       "packageName": null,
