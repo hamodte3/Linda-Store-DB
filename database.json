@@ -14,6 +14,28 @@
   },
   "apps": [
     {
+      "id": 227,
+      "title": "YacineTV",
+      "packageName": null,
+      "clonePackageName": null,
+      "version": "3.4",
+      "size": "29.3 MB",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hamodte3/Linda-Store-DB@main/icons/yacinetv.webp",
+      "category": "Daily",
+      "modInfo": "- مشاهدة المباريات والقنوات مجانآ ويدون اعلانات",
+      "description": "",
+      "changelog": "",
+      "isOpenSource": false,
+      "sourceUrl": null,
+      "excludeFromSync": false,
+      "vibrantColor": "#B60008",
+      "releaseDate": "2026-12-12",
+      "specificDownloadUrl": "https://github.com/hamodte3/Linda-Store-DB/releases/download/store-assets/YacineTV_V3.4.apk",
+      "isActive": true,
+      "isFeatured": false,
+      "variants": []
+    },
+    {
       "id": 226,
       "title": "Persona 2: Eternal Punishment",
       "packageName": null,
