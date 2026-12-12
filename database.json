@@ -33,7 +33,13 @@
       "specificDownloadUrl": "https://github.com/hamodte3/Linda-Store-DB/releases/download/store-assets/Persona_2_Eternal_Punishment.apk",
       "isActive": true,
       "isFeatured": false,
-      "variants": []
+      "variants": [
+        {
+          "name": "نسخة إضافية (Variant) (v1.0)",
+          "url": "https://github.com/hamodte3/Linda-Store-DB/releases/download/store-assets/Persona_2_Eternal_Punishment.chd",
+          "only_primary": false
+        }
+      ]
     },
     {
       "id": 225,
