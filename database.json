@@ -14,6 +14,28 @@
   },
   "apps": [
     {
+      "id": 229,
+      "title": "PT4Droid",
+      "packageName": null,
+      "clonePackageName": null,
+      "version": "0.2.1-test.26",
+      "size": "91.5 MB",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hamodte3/Linda-Store-DB@main/icons/pt4droid.webp",
+      "category": "Games",
+      "modInfo": "بورت كامل للعبة",
+      "description": "",
+      "changelog": "",
+      "isOpenSource": false,
+      "sourceUrl": null,
+      "excludeFromSync": false,
+      "vibrantColor": "#00E5FF",
+      "releaseDate": "2026-12-12",
+      "specificDownloadUrl": "https://dl.apkvision.org/p-t/PT4Droid-v0.2.1-test.26-APKVISION.apk",
+      "isActive": true,
+      "isFeatured": false,
+      "variants": []
+    },
+    {
       "id": 228,
       "title": "Pukey Goddess Rebuild",
       "packageName": null,
