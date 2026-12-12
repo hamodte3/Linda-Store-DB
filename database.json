@@ -2021,7 +2021,7 @@
         {
           "name": "نسخة خفيفة (Lite) (v3.16.1_lite)",
           "url": "https://github.com/hamodte3/Linda-Store-DB/releases/download/store-assets/anime-rift-3.16.1_lite.apk",
-          "only_primary": false
+          "only_primary": true
         }
       ],
       "isActive": true,
