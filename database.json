@@ -33,7 +33,13 @@
       "specificDownloadUrl": "https://dl.apkvision.org/p-t/PT4Droid-v0.2.1-test.26-APKVISION.apk",
       "isActive": true,
       "isFeatured": false,
-      "variants": []
+      "variants": [
+        {
+          "name": "Game File",
+          "url": "https://dl.apkvision.net/p-t/p-t-silent-hills-apkvision.zip",
+          "only_primary": false
+        }
+      ]
     },
     {
       "id": 228,
