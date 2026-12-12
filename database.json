@@ -14,6 +14,28 @@
   },
   "apps": [
     {
+      "id": 228,
+      "title": "Pukey Goddess Rebuild",
+      "packageName": null,
+      "clonePackageName": null,
+      "version": "1.0",
+      "size": "835.7 MB",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hamodte3/Linda-Store-DB@main/icons/pukey_goddess_rebuild.webp",
+      "category": "Games",
+      "modInfo": "هذا هو إصدار غير رسمي من لعبة PUKEY GODDESS SHOT TRICK لنظام أندرويد مع أزرار تحكم باللمس. استمتع باللعبة!",
+      "description": "",
+      "changelog": "",
+      "isOpenSource": false,
+      "sourceUrl": null,
+      "excludeFromSync": false,
+      "vibrantColor": "#ED68A1",
+      "releaseDate": "2026-12-12",
+      "specificDownloadUrl": "https://dl.apkvision.org/pukey-goddess-shot-trick/Pukey-Goddess-Rebuild-v1.0-APKVISION.apk",
+      "isActive": true,
+      "isFeatured": false,
+      "variants": []
+    },
+    {
       "id": 227,
       "title": "YacineTV",
       "packageName": null,
