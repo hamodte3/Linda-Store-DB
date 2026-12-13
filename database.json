@@ -38,6 +38,11 @@
           "name": "الحلقة الثانية",
           "url": "https://dl.apkvision.org/serious-sam/Serious-Sam-v1-05-2-TSE.apk",
           "only_primary": true
+        },
+        {
+          "name": "Obb + Cache",
+          "url": "https://dl.apkvision.org/serious-sam/Serious-Sam-TFE-TSE-cache.zip",
+          "only_primary": false
         }
       ]
     },
