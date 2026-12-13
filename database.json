@@ -14,6 +14,28 @@
   },
   "apps": [
     {
+      "id": 230,
+      "title": "reG",
+      "packageName": null,
+      "clonePackageName": null,
+      "version": "0.9.0",
+      "size": "355.6 MB",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hamodte3/Linda-Store-DB@main/icons/reg.webp",
+      "category": "Games",
+      "modInfo": "جي تي أي ٢ (reG2) نسخة مطورة خرافية! 🚗💨 جرافيكس أحسن، شاشة عريضة، وتحكم أسلس. اسرق سيارات، خلص مهمات، وافرض سيطرتك على العصابات. استمتع! 🎮🔥",
+      "description": "",
+      "changelog": "",
+      "isOpenSource": false,
+      "sourceUrl": null,
+      "excludeFromSync": false,
+      "vibrantColor": "#ECC601",
+      "releaseDate": "2026-12-13",
+      "specificDownloadUrl": "https://dl.apkvision.org/grand-theft-auto-2/reG2-v0.9.0-full-apkvision.apk",
+      "isActive": true,
+      "isFeatured": false,
+      "variants": []
+    },
+    {
       "id": 229,
       "title": "PT4Droid",
       "packageName": null,
