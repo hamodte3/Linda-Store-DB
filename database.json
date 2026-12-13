@@ -42,7 +42,7 @@
         {
           "name": "Obb + Cache",
           "url": "https://dl.apkvision.org/serious-sam/Serious-Sam-TFE-TSE-cache.zip",
-          "only_primary": false
+          "only_primary": true
         }
       ]
     },
