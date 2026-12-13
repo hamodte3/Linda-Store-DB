@@ -37,7 +37,7 @@
         {
           "name": "الحلقة الثانية",
           "url": "https://dl.apkvision.org/serious-sam/Serious-Sam-v1-05-2-TSE.apk",
-          "only_primary": false
+          "only_primary": true
         }
       ]
     },
