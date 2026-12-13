@@ -14,6 +14,28 @@
   },
   "apps": [
     {
+      "id": 231,
+      "title": "Serious Sam v1 05 2 TFE",
+      "packageName": null,
+      "clonePackageName": null,
+      "version": "1.0",
+      "size": "6.9 MB",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hamodte3/Linda-Store-DB@main/icons/serious_sam_v1_05_2_tfe.webp",
+      "category": "Games",
+      "modInfo": "الحلقة الاولى والثانية",
+      "description": "",
+      "changelog": "",
+      "isOpenSource": false,
+      "sourceUrl": null,
+      "excludeFromSync": false,
+      "vibrantColor": "#FFF100",
+      "releaseDate": "2026-12-13",
+      "specificDownloadUrl": "https://dl.apkvision.org/serious-sam/Serious-Sam-v1-05-2-TFE.apk",
+      "isActive": true,
+      "isFeatured": false,
+      "variants": []
+    },
+    {
       "id": 230,
       "title": "GTA 2",
       "packageName": null,
