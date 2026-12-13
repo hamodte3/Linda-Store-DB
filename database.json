@@ -14,6 +14,28 @@
   },
   "apps": [
     {
+      "id": 232,
+      "title": "Fallout New Vegas",
+      "packageName": null,
+      "clonePackageName": null,
+      "version": "0.1.1-ttom795-bound",
+      "size": "67.6 MB",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hamodte3/Linda-Store-DB@main/icons/fallout_new_vegas.webp",
+      "category": "Games",
+      "modInfo": "بورت غير رسمي لـ Fallout: NV على أندرويد! ☢️ مع تحكم باللمس. استمتعوا! 🎮",
+      "description": "",
+      "changelog": "",
+      "isOpenSource": false,
+      "sourceUrl": null,
+      "excludeFromSync": false,
+      "vibrantColor": "#550A0E",
+      "releaseDate": "2026-12-13",
+      "specificDownloadUrl": "https://dl.apkvision.org/fallout/Fallout-New-Vegas-v0.1.1-ttom795-bound-apkvision.apk",
+      "isActive": true,
+      "isFeatured": false,
+      "variants": []
+    },
+    {
       "id": 231,
       "title": "Serious Sam v1 05 2 TFE",
       "packageName": null,
