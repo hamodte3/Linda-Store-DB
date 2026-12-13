@@ -37,7 +37,7 @@
         {
           "name": "Game File",
           "url": "https://dl.apkvision.net/p-t/p-t-silent-hills-apkvision.zip",
-          "only_primary": false
+          "only_primary": true
         }
       ]
     },
