@@ -886,7 +886,7 @@
       "category": "Games",
       "modInfo": "Installation Guide:\n1. Download and install the BioShock APK.\n2. Download the game data archive.\n3. Open the app and tap \"Allow\" to grant All Files Access.\n4. Under \"Game Files\", tap ZIP Archive... (or Folder... if already extracted) and select the game data.\n5. Once ready, tap \"Play\" to start the game.",
       "description": "",
-      "changelog": "تم إصلاح الأداء والتوقفات 🚀 وتسريع قراءة النصوص المحولة ✨",
+      "changelog": "• إعدادات جديدة للسلاح والذخيرة 🔫\n• خيار للنوى السريعة الاحتياطية ⚡️\n• تحسين تخزين أندرويد (MIUI) 📱\n• إصلاح عرض نسيج ETC2 ✅",
       "isOpenSource": false,
       "sourceUrl": null,
       "excludeFromSync": false,
