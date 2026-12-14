@@ -884,7 +884,7 @@
       "size": "97.6 MB",
       "iconUrl": "https://cdn.jsdelivr.net/gh/hamodte3/Linda-Store-DB@main/icons/bioshock.webp",
       "category": "Games",
-      "modInfo": "Installation Guide:\n1. Download and install the BioShock APK.\n2. Download the game data archive.\n3. Open the app and tap \"Allow\" to grant All Files Access.\n4. Under \"Game Files\", tap ZIP Archive... (or Folder... if already extracted) and select the game data.\n5. Once ready, tap \"Play\" to start the game.",
+      "modInfo": "طريقة التثبيت: 🛠️\n1. نزّل وثبّت BioShock APK 📲\n2. حمّل ملفات اللعبة 📦\n3. افتح التطبيق ووافق على \"الوصول للملفات\" ✅\n4. من \"Game Files\" اختر ملف الـ ZIP أو المجلد 📂\n5. اضغط \"Play\" واستمتع! 🎮",
       "description": "",
       "changelog": "• إعدادات جديدة للسلاح والذخيرة 🔫\n• خيار للنوى السريعة الاحتياطية ⚡️\n• تحسين تخزين أندرويد (MIUI) 📱\n• إصلاح عرض نسيج ETC2 ✅",
       "isOpenSource": false,
