@@ -3308,7 +3308,7 @@
       "title": "Silent Hill 2",
       "packageName": "com.konami.silenthill2",
       "version": "1.0",
-      "size": "2.33 GB",
+      "size": "0.0 MB",
       "iconUrl": "https://cdn.jsdelivr.net/gh/hamodte3/Linda-Store-DB@main/icons/silent_hill_2.png",
       "category": "Games",
       "modInfo": "Full Game Port",
@@ -3317,10 +3317,11 @@
       "isOpenSource": false,
       "sourceUrl": null,
       "vibrantColor": "#424949",
-      "specificDownloadUrl": "https://clck.ru/3VNH4Y",
+      "specificDownloadUrl": "https://clck.ru/3XfRZF",
       "isActive": true,
       "isFeatured": false,
-      "variants": []
+      "variants": [],
+      "releaseDate": "2026-12-15"
     },
     {
       "id": 84,
