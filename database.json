@@ -3074,8 +3074,8 @@
       "id": 57,
       "title": "Neverness to Everness",
       "packageName": "com.hotta.nte",
-      "version": "1.4.1",
-      "size": "1.52 GB",
+      "version": "1.5.1.91915",
+      "size": "1.66 GB",
       "iconUrl": "https://apkvision.org/wp-content/uploads/2026/05/nte-neverness-to-everness-140x140.png",
       "category": "Games",
       "modInfo": "Unreal Engine 5 Urban Open-World",
@@ -3084,10 +3084,11 @@
       "isOpenSource": false,
       "sourceUrl": null,
       "vibrantColor": "#34495E",
-      "specificDownloadUrl": "https://dl.apkvision.org/nte-neverness-to-everness/NTE_%20Neverness%20to%20Everness_1.4.1.88728_apkvision.xapk",
+      "specificDownloadUrl": "https://dl.apkvision.org/nte-neverness-to-everness/NTE-Neverness-to-Everness-1.5.1.91915.xapk",
       "isActive": true,
       "isFeatured": false,
-      "variants": []
+      "variants": [],
+      "releaseDate": "2026-12-15"
     },
     {
       "id": 58,
