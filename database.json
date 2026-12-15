@@ -116,13 +116,7 @@
       "specificDownloadUrl": "https://dl.apkvision.org/p-t/PT4Droid-v1.1-APKVISION.apk?v=32f84141d0914294",
       "isActive": true,
       "isFeatured": false,
-      "variants": [
-        {
-          "name": "Game File",
-          "url": "https://dl.apkvision.org/p-t/PT4Droid-v1.1-APKVISION.apk?v=32f84141d0914294",
-          "only_primary": true
-        }
-      ]
+      "variants": []
     },
     {
       "id": 228,
