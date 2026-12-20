@@ -14,6 +14,28 @@
   },
   "apps": [
     {
+      "id": 233,
+      "title": "Blur",
+      "packageName": null,
+      "clonePackageName": null,
+      "version": "1.3",
+      "size": "86.7 MB",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hamodte3/Linda-Store-DB@main/icons/blur.webp",
+      "category": "Games",
+      "modInfo": "ضبابية النسخة غير الرسمية للأندرويد مع أزرار لمس! استمتع! 🏎️💨\n\nالتثبيت:\n1. ثبّت ملف APK 📲\n2. استخرج مجلد اللعبة بصيغة .7z 📂\n3. افتح التطبيق ➡️ اختر المجلد ➡️ حدد المجلد ➡️ ابدأ! 🚀",
+      "description": "",
+      "changelog": "",
+      "isOpenSource": false,
+      "sourceUrl": null,
+      "excludeFromSync": false,
+      "vibrantColor": "#F3CF3B",
+      "releaseDate": "2026-12-20",
+      "specificDownloadUrl": "https://dl.apkvision.org/blur/Blur-v1.3-full-apkvision.apk",
+      "isActive": true,
+      "isFeatured": false,
+      "variants": []
+    },
+    {
       "id": 232,
       "title": "Fallout New Vegas",
       "packageName": null,
