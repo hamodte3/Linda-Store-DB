@@ -37,7 +37,7 @@
         {
           "name": "Game File",
           "url": "https://dl.apkvision.net/blur/BLUR-apkvision.7z",
-          "only_primary": false
+          "only_primary": true
         }
       ]
     },
