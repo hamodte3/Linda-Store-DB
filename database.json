@@ -33,7 +33,13 @@
       "specificDownloadUrl": "https://dl.apkvision.org/batman-arkham-origins-port/Batman-Arkham-Origins-v0.1.3-APKVISION.apk",
       "isActive": true,
       "isFeatured": false,
-      "variants": []
+      "variants": [
+        {
+          "name": "Game File",
+          "url": "https://dl.apkvision.net/batman-arkham-origins-port/ArkhamOrigins-apkvision.7z",
+          "only_primary": false
+        }
+      ]
     },
     {
       "id": 233,
