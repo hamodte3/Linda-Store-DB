@@ -14,6 +14,28 @@
   },
   "apps": [
     {
+      "id": 234,
+      "title": "Batman Arkham Origins",
+      "packageName": null,
+      "clonePackageName": null,
+      "version": "0.1.3",
+      "size": "67.1 MB",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hamodte3/Linda-Store-DB@main/icons/batman_arkham_origins.webp",
+      "category": "Games",
+      "modInfo": "هذا إصدار غير رسمي من لعبة Shadow of the Batman: Arkham Origins لأجهزة أندرويد مع أزرار تحكم باللمس. استمتع باللعبة!",
+      "description": "",
+      "changelog": "",
+      "isOpenSource": false,
+      "sourceUrl": null,
+      "excludeFromSync": false,
+      "vibrantColor": "#8BB1D8",
+      "releaseDate": "2026-12-20",
+      "specificDownloadUrl": "https://dl.apkvision.org/batman-arkham-origins-port/Batman-Arkham-Origins-v0.1.3-APKVISION.apk",
+      "isActive": true,
+      "isFeatured": false,
+      "variants": []
+    },
+    {
       "id": 233,
       "title": "Blur",
       "packageName": null,
