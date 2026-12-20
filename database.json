@@ -33,7 +33,13 @@
       "specificDownloadUrl": "https://dl.apkvision.org/blur/Blur-v1.3-full-apkvision.apk",
       "isActive": true,
       "isFeatured": false,
-      "variants": []
+      "variants": [
+        {
+          "name": "Game File",
+          "url": "https://dl.apkvision.net/blur/BLUR-apkvision.7z",
+          "only_primary": false
+        }
+      ]
     },
     {
       "id": 232,
