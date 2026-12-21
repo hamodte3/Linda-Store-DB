@@ -37,7 +37,7 @@
         {
           "name": "Clone",
           "url": "https://myinsta.dev/api/download/6c4f4579-cf18-49b2-af6f-fa05c32c6069?locale=en",
-          "only_primary": false
+          "only_primary": true
         }
       ]
     },
