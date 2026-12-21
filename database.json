@@ -14,6 +14,28 @@
   },
   "apps": [
     {
+      "id": 235,
+      "title": "cb073847 3cb5 430a b152 d1f013f027e",
+      "packageName": null,
+      "clonePackageName": null,
+      "version": "1.0",
+      "size": "260.5 MB",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hamodte3/Linda-Store-DB@main/icons/cb073847_3cb5_430a_b152_d1f013f027e.webp",
+      "category": "Daily",
+      "modInfo": "وضع الشبح\nثيم أموليد اسود غامق\nخصوصية قابلة للتخصيص\nخالٍ من المشتتات\nواجهة مستخدم قابلة للتخصيص بالكامل\nوضع المطور",
+      "description": "",
+      "changelog": "",
+      "isOpenSource": false,
+      "sourceUrl": null,
+      "excludeFromSync": false,
+      "vibrantColor": "#FF00D1",
+      "releaseDate": "2026-12-21",
+      "specificDownloadUrl": "https://myinsta.dev/api/download/cb073847-3cb5-430a-b152-d1f013f027e1?locale=en",
+      "isActive": true,
+      "isFeatured": false,
+      "variants": []
+    },
+    {
       "id": 234,
       "title": "Batman Arkham Origins",
       "packageName": null,
