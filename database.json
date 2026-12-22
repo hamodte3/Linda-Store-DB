@@ -14,6 +14,28 @@
   },
   "apps": [
     {
+      "id": 236,
+      "title": "Resident Evil Revelations Port",
+      "packageName": null,
+      "clonePackageName": null,
+      "version": "1.0",
+      "size": "25.4 MB",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hamodte3/Linda-Store-DB@main/icons/resident_evil_revelations_port.webp",
+      "category": "Games",
+      "modInfo": "بورت Resident Evil Revelations للأندرويد 🎮 استمتعوا! ✨\n\nطريقة التثبيت:\n1. ثبت الـ APK 📲\n2. فك ضغط الـ .zip لملفات يظهرلك بالمجلد romfs و spv.zip 📂\n3. افتح التطبيق ➡️ أعطه الصلاحيات ➡️ اختر مجلد اللعبة 🎯\n4. انتظر تحميل الـ shaders ⏳\n5. اضغط PLAY والعب! 🚀",
+      "description": "",
+      "changelog": "",
+      "isOpenSource": false,
+      "sourceUrl": null,
+      "excludeFromSync": false,
+      "vibrantColor": "#D22B23",
+      "releaseDate": "2026-12-22",
+      "specificDownloadUrl": "https://dl.apkvision.org/resident-evil-revelations/Resident-Evil-Revelations-Port-v1.0-full-apkvision.apk",
+      "isActive": true,
+      "isFeatured": false,
+      "variants": []
+    },
+    {
       "id": 235,
       "title": "MyInsta",
       "packageName": null,
