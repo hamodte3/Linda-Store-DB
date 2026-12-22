@@ -33,7 +33,13 @@
       "specificDownloadUrl": "https://dl.apkvision.org/resident-evil-revelations/Resident-Evil-Revelations-Port-v1.0-full-apkvision.apk",
       "isActive": true,
       "isFeatured": false,
-      "variants": []
+      "variants": [
+        {
+          "name": "Game Files",
+          "url": "https://dl.apkvision.net/resident-evil-revelations/RERevelations-apkvision.zip",
+          "only_primary": false
+        }
+      ]
     },
     {
       "id": 235,
