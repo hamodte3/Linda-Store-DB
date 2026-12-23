@@ -14,6 +14,28 @@
   },
   "apps": [
     {
+      "id": 241,
+      "title": "Blasphemous",
+      "packageName": null,
+      "clonePackageName": null,
+      "version": "1.1",
+      "size": "125.6 MB",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hamodte3/Linda-Store-DB@main/icons/blasphemous.webp",
+      "category": "Games",
+      "modInfo": "بلوسفاموس 2 ( بدون فلتر /غير رسمي للأندرويد ) 📱🎮\n\nتحكم باللمس + تحميل بحجم 1.4 جيجابايت عند التشغيل 🔧",
+      "description": "",
+      "changelog": "",
+      "isOpenSource": false,
+      "sourceUrl": null,
+      "excludeFromSync": false,
+      "vibrantColor": "#DDA050",
+      "releaseDate": "2026-12-23",
+      "specificDownloadUrl": "https://dl.apkvision.org/blasphemous-2/Blasphemous-2-v1.1-APKVISION.apk",
+      "isActive": true,
+      "isFeatured": false,
+      "variants": []
+    },
+    {
       "id": 240,
       "title": "God of War Collection",
       "packageName": null,
