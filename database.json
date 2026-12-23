@@ -37,7 +37,7 @@
         {
           "name": "Game Files",
           "url": "https://dl.apkvision.net/dark-souls-remastered/DSRNative-data-apkvision.7z",
-          "only_primary": false
+          "only_primary": true
         }
       ]
     },
