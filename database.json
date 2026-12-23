@@ -37,7 +37,7 @@
         {
           "name": "Game Files",
           "url": "https://dl.apkvision.net/god-of-war-collection/God-of-War-Collection-apkvision.zip",
-          "only_primary": false
+          "only_primary": true
         }
       ]
     },
