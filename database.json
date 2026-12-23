@@ -33,7 +33,13 @@
       "specificDownloadUrl": "https://dl.apkvision.org/resident-evil-5/Resident-Evil-5-v1.0.0-APKVISION.apk",
       "isActive": true,
       "isFeatured": false,
-      "variants": []
+      "variants": [
+        {
+          "name": "Game Files",
+          "url": "https://www.mediafire.com/file/vxb077skpgnda3y/game.zip/file?action=check",
+          "only_primary": false
+        }
+      ]
     },
     {
       "id": 236,
