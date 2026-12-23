@@ -14,6 +14,28 @@
   },
   "apps": [
     {
+      "id": 239,
+      "title": "Dead Rising",
+      "packageName": null,
+      "clonePackageName": null,
+      "version": "1.0",
+      "size": "6.03 GB",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hamodte3/Linda-Store-DB@main/icons/dead_rising.webp",
+      "category": "Games",
+      "modInfo": "بورت غير رسمي لـ Dead Rising 2 على أندرويد مع تحكم باللمس. استمتعوا! 🎮🔥",
+      "description": "",
+      "changelog": "",
+      "isOpenSource": false,
+      "sourceUrl": null,
+      "excludeFromSync": false,
+      "vibrantColor": "#C89F1F",
+      "releaseDate": "2026-12-23",
+      "specificDownloadUrl": "https://dl.apkvision.net/dead-rising-2/Dead-Rising-2-apkvision.zip",
+      "isActive": true,
+      "isFeatured": false,
+      "variants": []
+    },
+    {
       "id": 238,
       "title": "Sniper Elite",
       "packageName": null,
