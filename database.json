@@ -33,7 +33,13 @@
       "specificDownloadUrl": "https://dl.apkvision.org/gta-4-mobile/Liberty-Recompiled-v0.5.9.3-full-apkvision.apk",
       "isActive": true,
       "isFeatured": false,
-      "variants": []
+      "variants": [
+        {
+          "name": "Game Files",
+          "url": "https://dl.apkvision.net/gta-4-mobile/GTA-IV-apkvision.zip",
+          "only_primary": false
+        }
+      ]
     },
     {
       "id": 244,
