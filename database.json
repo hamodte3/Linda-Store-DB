@@ -33,7 +33,13 @@
       "specificDownloadUrl": "https://dl.apkvision.org/dark-souls-2-scholar-of-the-first-sin/Dark-Souls-II-Scholar-of-the-First-Sin-v0.6.1-apkvision.apk",
       "isActive": true,
       "isFeatured": false,
-      "variants": []
+      "variants": [
+        {
+          "name": "Game Files",
+          "url": "https://dl.apkvision.net/dark-souls-2-scholar-of-the-first-sin/Dark-Souls-II-Scholar-of-the-First-Sin-apkvision.7z",
+          "only_primary": false
+        }
+      ]
     },
     {
       "id": 243,
