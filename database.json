@@ -33,7 +33,13 @@
       "specificDownloadUrl": "https://dl.apkvision.org/dark-souls-remastered/Dark-Souls-Remastered-v0.1.703-apkvision.apk",
       "isActive": true,
       "isFeatured": false,
-      "variants": []
+      "variants": [
+        {
+          "name": "Game Files",
+          "url": "https://dl.apkvision.net/dark-souls-remastered/DSRNative-data-apkvision.7z",
+          "only_primary": false
+        }
+      ]
     },
     {
       "id": 242,
