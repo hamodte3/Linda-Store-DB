@@ -14,6 +14,28 @@
   },
   "apps": [
     {
+      "id": 244,
+      "title": "Dark Souls II Scholar of the First Sin",
+      "packageName": null,
+      "clonePackageName": null,
+      "version": "0.6.1",
+      "size": "41.6 MB",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hamodte3/Linda-Store-DB@main/icons/dark_souls_ii_scholar_of_the_first_sin.webp",
+      "category": "Games",
+      "modInfo": "نسخة غير رسمية من Dark Souls 2 للأندرويد مع تحكم باللمس! 🎮✨\n\nطريقة التشغيل:\n1. ثبت الـ APK 📲\n2. فك ضغط ملف الـ .7z لملفات Disc 1 & 2 📂\n3. استورد Disc 1 (اللعبة) ثم Disc 2 (الإضافات) 💿\n4. اضغط “START GAME” واستمتع! ⚔️🔥",
+      "description": "",
+      "changelog": "",
+      "isOpenSource": false,
+      "sourceUrl": null,
+      "excludeFromSync": false,
+      "vibrantColor": "#40240C",
+      "releaseDate": "2026-12-23",
+      "specificDownloadUrl": "https://dl.apkvision.org/dark-souls-2-scholar-of-the-first-sin/Dark-Souls-II-Scholar-of-the-First-Sin-v0.6.1-apkvision.apk",
+      "isActive": true,
+      "isFeatured": false,
+      "variants": []
+    },
+    {
       "id": 243,
       "title": "Dark Souls Remastered",
       "packageName": null,
