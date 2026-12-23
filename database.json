@@ -14,6 +14,28 @@
   },
   "apps": [
     {
+      "id": 240,
+      "title": "God of War Collection",
+      "packageName": null,
+      "clonePackageName": null,
+      "version": "0.1.5",
+      "size": "29.3 MB",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hamodte3/Linda-Store-DB@main/icons/god_of_war_collection.webp",
+      "category": "Games",
+      "modInfo": "نسخة God of War Collection للأندرويد! 🎮 استمتع! 🔥\n\nطريقة التثبيت:\n1. ثبت الـ APK 📲\n2. انقل ملفات gowHD_PSV.pkg و work.bin من لمجلد يلي استخرجته ل Download 📂\n3. افتح التطبيق ➡️ وافق على الصلاحيات ➡️ اضغط “Install the game” ✅\n4. التطبيق بيتعرف على الملفات تلقائياً (أو اخترها يدوياً) 🔍\n5. اضغط Install (إضافات HD اختيارية +1.7GB) والعب! 🚀",
+      "description": "",
+      "changelog": "",
+      "isOpenSource": false,
+      "sourceUrl": null,
+      "excludeFromSync": false,
+      "vibrantColor": "#F6AF17",
+      "releaseDate": "2026-12-23",
+      "specificDownloadUrl": "https://dl.apkvision.org/god-of-war-collection/God-of-War-Collection-v0.1.5-apkvision.apk",
+      "isActive": true,
+      "isFeatured": false,
+      "variants": []
+    },
+    {
       "id": 239,
       "title": "Dead Rising 2",
       "packageName": null,
