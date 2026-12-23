@@ -529,7 +529,7 @@
       "category": "Games",
       "modInfo": "بورت للاندرويد.",
       "description": "",
-      "changelog": "",
+      "changelog": "تحسينات Mali/PanVK (SyaVK G925) 🛠️: إصلاحات AFBC/CRC، إعدادات غير متزامنة، وسجلات تصحيح.\nDXVK-Sarek 1.15 📱: إصلاح شاشة مائلة 90° على أندرويد.\nالتحكم 🎮: حساسية مضاعفة (حتى 500%)، استجابة أفضل، وإصلاح الجيروسكوب.",
       "isOpenSource": false,
       "sourceUrl": null,
       "excludeFromSync": false,
