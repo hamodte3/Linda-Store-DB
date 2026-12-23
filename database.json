@@ -33,7 +33,13 @@
       "specificDownloadUrl": "https://dl.apkvision.org/god-of-war-collection/God-of-War-Collection-v0.1.5-apkvision.apk",
       "isActive": true,
       "isFeatured": false,
-      "variants": []
+      "variants": [
+        {
+          "name": "Game Files",
+          "url": "https://dl.apkvision.net/god-of-war-collection/God-of-War-Collection-apkvision.zip",
+          "only_primary": false
+        }
+      ]
     },
     {
       "id": 239,
