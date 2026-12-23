@@ -14,6 +14,28 @@
   },
   "apps": [
     {
+      "id": 238,
+      "title": "Sniper Elite",
+      "packageName": null,
+      "clonePackageName": null,
+      "version": "1.0",
+      "size": "126.6 MB",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hamodte3/Linda-Store-DB@main/icons/sniper_elite.webp",
+      "category": "Games",
+      "modInfo": "لعبة كاملة بنسختها",
+      "description": "",
+      "changelog": "",
+      "isOpenSource": false,
+      "sourceUrl": null,
+      "excludeFromSync": false,
+      "vibrantColor": "#00E5FF",
+      "releaseDate": "2026-12-23",
+      "specificDownloadUrl": "https://dl.apkvision.org/sniper-elite/Sniper-Elite-v1.0-APKVISION.apk",
+      "isActive": true,
+      "isFeatured": false,
+      "variants": []
+    },
+    {
       "id": 237,
       "title": "Resident Evil 5",
       "packageName": null,
