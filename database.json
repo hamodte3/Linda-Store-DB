@@ -14,6 +14,28 @@
   },
   "apps": [
     {
+      "id": 243,
+      "title": "Dark Souls Remastered",
+      "packageName": null,
+      "clonePackageName": null,
+      "version": "0.1.703",
+      "size": "11.1 MB",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hamodte3/Linda-Store-DB@main/icons/dark_souls_remastered.webp",
+      "category": "Games",
+      "modInfo": "داك سولز ريماسترد على أندرويد! 🎮 تتضمن أزرار تحكم باللمس. استمتع! 🔥\n\nطريقة التثبيت:\n1. ثبّت ملف APK 📲\n2. استخرج DSRNative-data-apkvision.7z إلى المسار /Download/DSRNative/game/ (يجب أن يحتوي على exefs و dvdbnd0.bdt) 📂\n3. افتح المشغّل ➡️ اختر المجلد ➡️ حدد مجلد اللعبة ✅",
+      "description": "",
+      "changelog": "",
+      "isOpenSource": false,
+      "sourceUrl": null,
+      "excludeFromSync": false,
+      "vibrantColor": "#F09F6A",
+      "releaseDate": "2026-12-23",
+      "specificDownloadUrl": "https://dl.apkvision.org/dark-souls-remastered/Dark-Souls-Remastered-v0.1.703-apkvision.apk",
+      "isActive": true,
+      "isFeatured": false,
+      "variants": []
+    },
+    {
       "id": 242,
       "title": "Manhunt",
       "packageName": null,
