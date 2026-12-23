@@ -37,7 +37,7 @@
         {
           "name": "Game Files",
           "url": "https://dl.apkvision.net/dark-souls-2-scholar-of-the-first-sin/Dark-Souls-II-Scholar-of-the-First-Sin-apkvision.7z",
-          "only_primary": false
+          "only_primary": true
         }
       ]
     },
