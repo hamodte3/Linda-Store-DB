@@ -14,6 +14,28 @@
   },
   "apps": [
     {
+      "id": 237,
+      "title": "Resident Evil",
+      "packageName": null,
+      "clonePackageName": null,
+      "version": "1.0.0",
+      "size": "49.5 MB",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hamodte3/Linda-Store-DB@main/icons/resident_evil.webp",
+      "category": "Games",
+      "modInfo": "نسخة أندرويد من ريزIDENT إيفل 5 (غير رسمية) مع أزرار تحكم باللمس! استمتعوا! 🎮\n\nطريقة التثبيت:\n1. ثبّت ملف APK 📲\n2. امنح الأذونات ✅\n3. اختر game.zip 📦\n4. فك ضغط الملفات ⏳\n5. العب واستمتع! 🔥",
+      "description": "",
+      "changelog": "",
+      "isOpenSource": false,
+      "sourceUrl": null,
+      "excludeFromSync": false,
+      "vibrantColor": "#E0A100",
+      "releaseDate": "2026-12-23",
+      "specificDownloadUrl": "https://dl.apkvision.org/resident-evil-5/Resident-Evil-5-v1.0.0-APKVISION.apk",
+      "isActive": true,
+      "isFeatured": false,
+      "variants": []
+    },
+    {
       "id": 236,
       "title": "Resident Evil Revelations Port",
       "packageName": null,
