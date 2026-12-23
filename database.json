@@ -14,6 +14,28 @@
   },
   "apps": [
     {
+      "id": 245,
+      "title": "Liberty Recompiled",
+      "packageName": null,
+      "clonePackageName": null,
+      "version": "0.5.9.3",
+      "size": "45.8 MB",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hamodte3/Linda-Store-DB@main/icons/liberty_recompiled.webp",
+      "category": "Games",
+      "modInfo": "نسخة غير رسمية من GTA IV لأندرويد! 🎮 أزرار اللمس جاهزة. استمتع! ✨\n\nطريقة التثبيت:\n1. ثبّت تطبيق APK 📲\n2. استخرج GTA-IV-apkvision.zip 📦\n3. افتح المشغّل واسمح بالوصول 🔓\n4. اختر ملف اللعبة الأساسي .iso وتحديث العنوان 8 💿\n5. اضغط على تثبيت وانتظر ⏳\n6. اضغط على تشغيل! 🚀",
+      "description": "",
+      "changelog": "",
+      "isOpenSource": false,
+      "sourceUrl": null,
+      "excludeFromSync": false,
+      "vibrantColor": "#6E8B89",
+      "releaseDate": "2026-12-23",
+      "specificDownloadUrl": "https://dl.apkvision.org/gta-4-mobile/Liberty-Recompiled-v0.5.9.3-full-apkvision.apk",
+      "isActive": true,
+      "isFeatured": false,
+      "variants": []
+    },
+    {
       "id": 244,
       "title": "Dark Souls II Scholar of the First Sin",
       "packageName": null,
