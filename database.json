@@ -33,7 +33,13 @@
       "specificDownloadUrl": "https://dl.apkvision.org/manhunt/Manhunt-v1.0.1-APKVISION.apk",
       "isActive": true,
       "isFeatured": false,
-      "variants": []
+      "variants": [
+        {
+          "name": "Game Files",
+          "url": "https://dl.apkvision.net/manhunt/Manhunt-apkvision.7z",
+          "only_primary": false
+        }
+      ]
     },
     {
       "id": 241,
