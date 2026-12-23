@@ -14,6 +14,28 @@
   },
   "apps": [
     {
+      "id": 242,
+      "title": "Manhunt",
+      "packageName": null,
+      "clonePackageName": null,
+      "version": "1.0.1",
+      "size": "173.0 MB",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hamodte3/Linda-Store-DB@main/icons/manhunt.webp",
+      "category": "Games",
+      "modInfo": "لعبة كاملة",
+      "description": "",
+      "changelog": "",
+      "isOpenSource": false,
+      "sourceUrl": null,
+      "excludeFromSync": false,
+      "vibrantColor": "#5A071B",
+      "releaseDate": "2026-12-23",
+      "specificDownloadUrl": "https://dl.apkvision.org/manhunt/Manhunt-v1.0.1-APKVISION.apk",
+      "isActive": true,
+      "isFeatured": false,
+      "variants": []
+    },
+    {
       "id": 241,
       "title": "Blasphemous 2",
       "packageName": null,
