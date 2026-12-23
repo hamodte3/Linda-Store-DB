@@ -2115,8 +2115,8 @@
       "title": "Poppy Playtime: Chapter 5",
       "packageName": "com.unrealplaystudio.playtime5",
       "clonePackageName": null,
-      "version": "0.2.5",
-      "size": "718.1 MB",
+      "version": "1.0.20",
+      "size": "2.49 GB",
       "vibrantColor": "#00E5FF",
       "description": "Toy factory horror adventure.",
       "changelog": "",
@@ -2125,11 +2125,11 @@
       "isOpenSource": false,
       "sourceUrl": null,
       "excludeFromSync": false,
-      "specificDownloadUrl": "https://github.com/hamodte3/Linda-Store-DB/releases/download/v_1787857246/Poppy_Playtime_Chapter_5_0.2.5.apk",
+      "specificDownloadUrl": "https://dl.apkvision.org/poppy-playtime-chapter-5/Poppy-Playtime-Chapter-5-v1.0.20-full-apkvision.apk",
       "isActive": true,
       "isFeatured": false,
       "iconUrl": "https://cdn.jsdelivr.net/gh/hamodte3/Linda-Store-DB@main/icons/com.unrealplaystudio.playtime5.png",
-      "releaseDate": "2026-08-27"
+      "releaseDate": "2026-12-23"
     },
     {
       "id": 124,
