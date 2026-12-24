@@ -14,6 +14,28 @@
   },
   "apps": [
     {
+      "id": 246,
+      "title": "DOOM",
+      "packageName": null,
+      "clonePackageName": null,
+      "version": "1.0.14",
+      "size": "362.0 MB",
+      "iconUrl": "https://cdn.jsdelivr.net/gh/hamodte3/Linda-Store-DB@main/icons/doom.webp",
+      "category": "Games",
+      "modInfo": "كاملة ومدفوعة",
+      "description": "",
+      "changelog": "",
+      "isOpenSource": false,
+      "sourceUrl": null,
+      "excludeFromSync": false,
+      "vibrantColor": "#F00B12",
+      "releaseDate": "2026-12-24",
+      "specificDownloadUrl": "https://dl.apkvision.org/doom/DOOM-v1.0.14-full-apkvision.apk",
+      "isActive": true,
+      "isFeatured": false,
+      "variants": []
+    },
+    {
       "id": 245,
       "title": "GTA 4",
       "packageName": null,
